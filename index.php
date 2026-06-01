@@ -1,176 +1,239 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LionScape - Página Principal</title>
+    <title>LionScape - Home</title>
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header id="site-header">
     <div class="page-container nav-inner">
-      <a href="#inicio" class="brand">LionScape</a>
+      <a href="#home" class="brand">LionScape</a>
       <nav id="main-nav">
-        <a href="#ini cio">Inicio</a>
-        <a href="#quienes-somos">Quienes Somos</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#referencias">Referencias</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#references">References</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <button class="burger" id="burger" aria-label="Abrir menú">☰</button>
+      <button class="burger" id="burger" aria-label="Open menu">☰</button>
       <div class="mobile-menu" id="mobile-menu">
-        <a href="#inicio">Inicio</a>
-        <a href="#quienes-somos">Quienes Somos</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#referencias">Referencias</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#references">References</a>
+        <a href="#contact">Contact</a>
       </div>
     </div>
   </header>
 
   <main class="page-container">
-    <section id="inicio" class="hero">
+    <section id="home" class="hero">
+      <div class="carousel">
+        <img src="img/Logo.jpeg" alt="LionScape" class="carousel-image" />
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-prev">❮</button>
+        <button class="carousel-next">❯</button>
+      </div>
       <div class="hero-content">
         <h1>LIONSCAPE</h1>
         <p>CONSTRUCTION INC.</p>
         <div class="cta-group">
-          <a href="#contacto" class="btn btn-primary">Contactar ahora</a>
-          <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+          <a href="#contact" class="btn btn-primary">Contact Us</a>
+          <a href="#services" class="btn btn-secondary">View Services</a>
         </div>
       </div>
     </section>
 
-    <section id="quienes-somos">
+    <section id="about">
       <div class="section-header">
-        <h2>Quienes Somos</h2>
+        <h2>About Us</h2>
       </div>
-      <p class="section-text">Somos un equipo creativo y técnico especializado en soluciones web. Ofrecemos diseño, desarrollo y soporte para que tu marca crezca con presencia digital sólida y elegante.</p>
+      <p class="section-text">We are a creative and technical team specialized in landscaping and irrigation solutions. We offer design, installation, and support to make your outdoor spaces beautiful and functional with solid, professional service.</p>
       <div class="cards">
         <article class="card">
-          <h3>Misión</h3>
-          <p>Crear sitios claros, rápidos y efectivos que conecten tu mensaje con clientes potenciales y dejen una impresión profesional.</p>
+          <h3>Mission</h3>
+          <p>Deliver exceptional landscaping and irrigation solutions that enhance outdoor spaces and provide reliable performance for years to come.</p>
         </article>
         <article class="card">
-          <h3>Visión</h3>
-          <p>Convertirnos en un aliado digital confiable, reconocido por calidad, creatividad y atención enfocada en resultados.</p>
+          <h3>Vision</h3>
+          <p>Become a trusted partner in outdoor construction, recognized for quality craftsmanship, innovation, and commitment to customer satisfaction.</p>
         </article>
         <article class="card">
-          <h3>Valores</h3>
-          <p>Transparencia, compromiso y cercanía. Trabajamos contigo para entregar soluciones reales y fáciles de gestionar.</p>
+          <h3>Values</h3>
+          <p>Transparency, reliability, and excellence. We work with you to deliver real solutions that exceed expectations.</p>
         </article>
       </div>
     </section>
 
-    <section id="servicios">
+    <section id="services">
       <div class="section-header">
-        <h2>Servicios</h2>
+        <h2>Services</h2>
       </div>
-      <p class="section-text">Ofrecemos servicios completos para tu sitio web y presencia digital. Te ayudamos desde la planificación hasta la entrega y soporte.</p>
-      <div class="cards">
-        <article class="card">
-          <h3>Diseño Web</h3>
-          <p>Creación de páginas con estilo propio, navegación clara y adaptadas a todos los dispositivos.</p>
-        </article>
-        <article class="card">
-          <h3>Desarrollo</h3>
-          <p>Implementación técnica con código optimizado, rápido y seguro para tu sitio o tienda online.</p>
-        </article>
-        <article class="card">
-          <h3>Soporte y Actualizaciones</h3>
-          <p>Mantenimiento continuo y mejoras periódicas para mantener tu sitio siempre funcionando correctamente.</p>
-        </article>
+      <p class="section-text">We offer comprehensive landscape and irrigation services. From planning to installation and maintenance, we help you create stunning outdoor spaces.</p>
+      
+      <h3 class="subsection-title">Smart Irrigation Solutions</h3>
+      <p class="section-text">Professional irrigation systems designed for efficiency and reliability. Our solutions deliver precise watering for healthier landscapes.</p>
+      <div class="tagline-grid">
+        <div class="tagline-card">
+          <p>"Smart irrigation. Reliable performance."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Efficient watering. Healthier landscapes."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Precision irrigation for lasting results."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Built for efficiency. Designed to perform."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Reliable systems. Consistent results."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Keeping landscapes healthy, one system at a time."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Professional irrigation, installed right."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Water smarter. Maintain better."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Quality irrigation built to last."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Efficient systems for healthier outdoor spaces."</p>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">Hardscape Services</h3>
+      <p class="section-text">Expert hardscape construction with precision and durability. Transform your outdoor spaces with quality craftsmanship you can trust.</p>
+      <div class="tagline-grid">
+        <div class="tagline-card">
+          <p>"Quality work that stands the test of time."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Built with precision. Made to last."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Strong foundations. Quality finishes."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Clean work. Lasting results."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Professional craftsmanship you can trust."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Attention to detail in every stone."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Reliable quality, built to last."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Transforming outdoor spaces with care and precision."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Quality you can see. Results you can trust."</p>
+        </div>
+        <div class="tagline-card">
+          <p>"Crafted with care, built for durability."</p>
+        </div>
       </div>
     </section>
 
-    <section id="referencias">
+    <section id="references">
       <div class="section-header">
-        <h2>Referencias</h2>
+        <h2>References</h2>
       </div>
-      <p class="section-text">Trabajamos con clientes de diversos sectores, ofreciendo resultados concretos y diseños que comunican el valor de cada marca.</p>
+      <p class="section-text">We work with clients across diverse sectors, delivering concrete results and designs that showcase the value of every project.</p>
       <div class="reference">
         <article class="reference-item">
-          <h4>Empresa de servicios</h4>
-          <p>Rediseñamos su sitio para mejorar la captación de clientes, con formularios claros y una estructura más atractiva.</p>
+          <h4>Residential Irrigation Project</h4>
+          <p>We designed and installed a complete irrigation system for a residential property, improving water efficiency by 40% while maintaining landscape health.</p>
         </article>
         <article class="reference-item">
-          <h4>Marca personal</h4>
-          <p>Desarrollamos una landing page profesional para un consultor, con una presentación moderna y llamada a la acción visible.</p>
+          <h4>Commercial Hardscape</h4>
+          <p>Professional hardscape construction for a commercial property, featuring durable materials and precision workmanship that has lasted over 10 years.</p>
         </article>
         <article class="reference-item">
-          <h4>Proyecto local</h4>
-          <p>Implementamos una página responsive para una tienda pequeña, enfocada en redes sociales y contacto rápido por WhatsApp.</p>
+          <h4>Complete Landscape Renovation</h4>
+          <p>Full landscape transformation including hardscape elements and professional irrigation system installation for enhanced curb appeal and functionality.</p>
         </article>
       </div>
     </section>
 
-    <section id="contacto">
+    <section id="contact">
       <div class="section-header">
-        <h2>Contacto</h2>
+        <h2>Contact Us</h2>
       </div>
-      <p class="section-text">Encuentra las formas más directas de comunicarte con nosotros. Estamos disponibles para ayudarte por redes sociales, WhatsApp, correo y teléfono.</p>
+      <p class="section-text">Find the most direct ways to reach us. We're available to help you by social media, WhatsApp, email, and phone.</p>
       <div class="contact-grid">
         <div class="contact-card">
-          <h3>Redes sociales y contacto directo</h3>
+          <h3>Social Media & Direct Contact</h3>
           <div class="contact-list">
-            <div class="contact-item">
+            <a href="https://www.facebook.com/profile.php?id=61589053164353&mibextid=wwXIfr&rdid=vGHIA90Qbm8xvVkK&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1J7dBWEmxX%2F%3Fmibextid%3DwwXIfr#" class="contact-item" target="_blank">
               <span>f</span>
               <div>
                 <strong>Facebook</strong>
-                <small>/LionScapePage</small>
+                <small>/Teh LionScape</small>
               </div>
-            </div>
-            <div class="contact-item">
+            </a>
+            <a href="https://www.instagram.com/lionscapecontracting" class="contact-item" target="_blank">
               <span>📸</span>
               <div>
                 <strong>Instagram</strong>
-                <small>@LionScape</small>
+                <small>@lionscapecontracting</small>
               </div>
-            </div>
-            <div class="contact-item">
+            </a>
+            <a href="https://wa.me/19425885466" class="contact-item" target="_blank">
               <span>💬</span>
               <div>
                 <strong>WhatsApp</strong>
-                <small>+51 999 999 999</small>
+                <small>+1 942-588-5466</small>
               </div>
-            </div>
-            <div class="contact-item">
+            </a>
+            <a href="tel:+19425885466" class="contact-item">
               <span>📞</span>
               <div>
-                <strong>Teléfono</strong>
-                <small>+51 999 999 999</small>
+                <strong>Phone</strong>
+                <small>+1 942-588-5466</small>
               </div>
-            </div>
-            <div class="contact-item">
+            </a>
+            <a href="mailto:info.lionsacape@gmail.com" class="contact-item">
               <span>✉️</span>
               <div>
-                <strong>Correo</strong>
-                <small>hola@lionscape.com</small>
+                <strong>Email</strong>
+                <small>info.lionsacape@gmail.com</small>
               </div>
-            </div>
+            </a>
           </div>
         </div>
         <div class="contact-card">
-          <h3>Enviar mensaje</h3>
+          <h3>Send a Message</h3>
           <form class="contact-form" action="#" method="post">
             <div class="input-group">
-              <label for="nombre">Nombre</label>
-              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+              <label for="nombre">Name</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Your name" required />
             </div>
             <div class="input-group">
-              <label for="email">Correo electrónico</label>
-              <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required />
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
             </div>
             <div class="input-group">
-              <label for="mensaje">Mensaje</label>
-              <textarea id="mensaje" name="mensaje" placeholder="Escribe tu consulta..." required></textarea>
+              <label for="mensaje">Message</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Tell us your inquiry..." required></textarea>
             </div>
             <div class="form-actions">
-              <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+              <button class="btn btn-primary" type="submit">Send Message</button>
             </div>
           </form>
         </div>
       </div>
-      <div class="footer">LionScape © 2026 · Navegación rápida: Inicio · Quienes Somos · Servicios · Referencias · Contacto</div>
+      <div class="footer">LionScape © 2026 · Quick Links: Home · About Us · Services · Portfolio · Contact</div>
     </section>
   </main>
 
