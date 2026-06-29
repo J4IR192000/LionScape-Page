@@ -9,7 +9,9 @@
 <body>
   <header id="site-header">
     <div class="page-container nav-inner">
-      <a href="#home" class="brand">LionScape</a>
+      <a href="#home" class="brand" aria-label="LionScape home">
+        <img src="img/Name.jpeg" alt="LionScape" />
+      </a>
       <nav id="main-nav">
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
@@ -31,7 +33,10 @@
   <main class="page-container">
     <section id="home" class="hero">
       <div class="carousel">
-        <img src="img/Logo.jpeg" alt="LionScape" class="carousel-image" />
+        <img src="img/Photos/Hardscape/1.jpeg" alt="LionScape" class="carousel-image" />
+        <img src="img/Photos/Hardscape/2.jpeg" alt="LionScape" class="carousel-image" />
+        <img src="img/Photos/Hardscape/3.jpeg" alt="LionScape" class="carousel-image" />
+        <img src="img/Photos/Hardscape/4.jpeg" alt="LionScape" class="carousel-image" />
       </div>
       <div class="carousel-controls">
         <button class="carousel-prev">❮</button>
@@ -42,7 +47,7 @@
         <p>CONSTRUCTION INC.</p>
         <div class="cta-group">
           <a href="#contact" class="btn btn-primary">Contact Us</a>
-          <a href="#services" class="btn btn-secondary">View Services</a>
+          <a href="#services" class="btn btn-primary">View Services</a>
         </div>
       </div>
     </section>
@@ -76,6 +81,17 @@
       
       <h3 class="subsection-title">Smart Irrigation Solutions</h3>
       <p class="section-text">Professional irrigation systems designed for efficiency and reliability. Our solutions deliver precise watering for healthier landscapes.</p>
+      <section id="Irrigation" class="Irrigation">
+        <div class="carousel">
+          <img src="img/Photos/Irrigation/1.jpeg" alt="LionScape" class="carousel-image" />
+          <img src="img/Photos/Irrigation/2.jpeg" alt="LionScape" class="carousel-image" />
+          <img src="img/Photos/Irrigation/3.jpeg" alt="LionScape" class="carousel-image" />
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-prev">❮</button>
+          <button class="carousel-next">❯</button>
+        </div>
+      </section>
       <div class="tagline-grid">
         <div class="tagline-card">
           <p>"Smart irrigation. Reliable performance."</p>
@@ -111,6 +127,18 @@
 
       <h3 class="subsection-title">Hardscape Services</h3>
       <p class="section-text">Expert hardscape construction with precision and durability. Transform your outdoor spaces with quality craftsmanship you can trust.</p>
+      <section id="Hardscape" class="Hardscape">
+        <div class="carousel">
+          <img src="img/Photos/Hardscape/1.jpeg" alt="LionScape" class="carousel-image" />
+          <img src="img/Photos/Hardscape/2.jpeg" alt="LionScape" class="carousel-image" />
+          <img src="img/Photos/Hardscape/3.jpeg" alt="LionScape" class="carousel-image" />
+          <img src="img/Photos/Hardscape/4.jpeg" alt="LionScape" class="carousel-image" />
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-prev">❮</button>
+          <button class="carousel-next">❯</button>
+        </div>
+      </section>
       <div class="tagline-grid">
         <div class="tagline-card">
           <p>"Quality work that stands the test of time."</p>
@@ -179,7 +207,7 @@
               <span>f</span>
               <div>
                 <strong>Facebook</strong>
-                <small>/Teh LionScape</small>
+                <small>/The LionScape</small>
               </div>
             </a>
             <a href="https://www.instagram.com/lionscapecontracting" class="contact-item" target="_blank">
